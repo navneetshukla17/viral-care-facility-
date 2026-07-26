@@ -128,13 +128,15 @@ export function PlatformGuide() {
       run={run}
       continuous
       scrollToFirstStep
+      locale={{ skip: 'Skip Tour' }}
       onEvent={handleJoyrideCallback}
       options={{
         primaryColor: '#059669',
         zIndex: 100000,
         overlayClickAction: false,
         showProgress: true,
-        scrollOffset: 100
+        scrollOffset: 100,
+        buttons: ['back', 'skip', 'primary']
       }}
       styles={{
         tooltipContainer: {
